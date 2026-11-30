@@ -141,6 +141,8 @@ o	Y1
 •	Confirm that Y0 and Y1 are never both high at the same time, since only one output is active per select value.
 The waveform should agree with the truth table.
 
+<img width="696" height="249" alt="Screenshot 2026-11-20 123805" src="https://github.com/user-attachments/assets/bd621906-6211-417a-865e-de885eeb82e0" />
+
 ## Expected Result
 
 The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
@@ -151,7 +153,8 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
-<img width="1920" height="1080" alt="Screenshot (22)" src="https://github.com/user-attachments/assets/6dac2167-6e49-407a-8553-47590c3fd935" />
+
+<img width="1920" height="1080" alt="Screenshot (23)" src="https://github.com/user-attachments/assets/3962566e-5f46-4a0e-94f1-7d315e55c800" />
 
 
 ## Viva-Voce Questions
